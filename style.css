@@ -1,0 +1,64 @@
+/*Styling the header*/
+.header-section{
+display: flex;             
+/* The Magic Line */ 
+justify-content: space-between; /* Pushes items to opposite ends */ 
+align-items: center;      
+padding: 10px 10%; 
+ /* Centers items vertically */ 
+background-color: #fbb8b8; 
+color: rgb(183, 94, 94);
+}
+
+nav { 
+  display: flex; 
+  align-items: center; 
+} 
+ 
+nav a { 
+  color: rgb(183, 94, 94); 
+  text-decoration: none; 
+  margin: 0 15px; 
+  padding: 5px 10px; 
+  border-radius: 5px; 
+transition: background-color 0.3s; 
+} 
+nav a:hover { 
+background-color: #fffefe; 
+} 
+nav a.active { 
+background-color: #ffffff; 
+} 
+
+.cta-button { 
+background-color: #fc5971; 
+color: white; 
+padding: 10px 20px; 
+text-decoration: none; 
+border-radius: 5px; 
+transition: 0.3s; /* Makes the change smooth, not instant */ 
+} 
+.cta-button:hover { 
+background-color: #fc5971; 
+transform: translateY(-3px); /* Lifts the button up slightly */ 
+box-shadow: 0 5px 15px rgba(0,0,0,0.2); 
+}
+
+/*Styling the main content*/
+.main-content{
+    background-color: #ffffff;
+    padding: 40px;
+    margin: 20px auto; /*Space outside; 'auto' centers the box*/
+    width: 80%; /* Make the box narrower than the screen */
+    border-radius: 10px;
+}
+
+/*Styling the Footer*/
+.footer-section{
+    background-color: #fbb;
+    color: rgb(183 94 94);
+    padding: 10px;
+    text-align: center;
+    font-size: 12px;
+}
+
